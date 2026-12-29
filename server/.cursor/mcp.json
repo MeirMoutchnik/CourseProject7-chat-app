@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "customers": {
+      "command": "node",
+      "args": [
+        "E:\\My Documents\\meir\\Hi Tech - Dev Course\\Lessons\\12MPC4-chatProject\\server\\index.js"
+      ]
+    }
+  }
+}

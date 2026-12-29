@@ -1,0 +1,60 @@
+Chat project requirements
+=========================
+
+This project is written in JavaScript. Install Node.js first:
+https://nodejs.org
+
+The server uses these packages, listed in package.json:
+
+@google/genai
+@modelcontextprotocol/client
+@modelcontextprotocol/server
+@neondatabase/serverless
+cors
+dotenv
+express
+zod
+
+The client uses these packages, listed in client/package.json:
+
+react
+react-dom
+react-router-dom
+
+Create a .env file in the server folder with:
+
+DATABASE_URL=your_neon_database_url
+GEMINI_API_KEY=your_gemini_api_key
+
+Do not share the real values from .env.
+
+Install and run
+---------------
+
+1. Open a terminal in the server folder and install the server packages:
+
+   npm install
+
+2. Start the chat API:
+
+   npm run api
+
+   The API runs at http://localhost:4000
+
+3. If you also want the MCP chat server, open another terminal in the server folder:
+
+   npm run chat
+
+   The MCP chat server runs at http://localhost:3000
+
+4. Open another terminal in the client folder and install the client packages:
+
+   npm install
+
+5. Start the client:
+
+   npm run dev
+
+   Open http://localhost:5173
+
+The Home page needs the client and npm run api.

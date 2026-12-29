@@ -5,7 +5,7 @@ import NavBar from './components/NavBar'
 
 export default function App() {
   return (
-    <div>
+    <div className="app">
       <NavBar />
       <Routes>
         <Route path="/" element={<Home />} />

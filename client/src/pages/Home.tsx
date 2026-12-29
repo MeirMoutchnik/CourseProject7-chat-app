@@ -124,7 +124,7 @@ export default function Home() {
   }
 
   return (
-    <main className="home">
+    <main className="page home">
       <h1>What's on the agenda today?</h1>
       <div className="home-layout">
         <aside className="chat-menu">
